@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task</title>
+</head>
+<body>
+    <script>
+     let name = "John";
+let age = 30;
+let city = "New York";
+let role = "Developer";
+console.log(`Hello, my name is ${name}.
+I am ${age} years old.
+I live in ${city}.
+ I work as a ${role}.`);
+
+//  task 2
+
+const add=(a,b)=>{
+    return a+b;
+}
+console.log(add(20,10));
+
+const sub=(a,b)=>{
+    return a-b;
+}
+console.log(sub(20,10));
+
+const mul=(a,b)=>{
+    return a*b;
+}
+console.log(mul(20,10));
+
+const div=(a,b)=>{
+    return a/b;
+}
+console.log(div(20,10));
+
+// task 3
+
+const greetuser=(name,role="Developer")=>{
+    return `Hello ${name}, you are a ${role}.`;
+
+}
+console.log(greetuser("Alice", "Designer"));
+console.log(greetuser("Bob"));
+
+
+// task 4
+
+const Student={
+    names:"goku",
+    ages:20,
+    cource:"full stack",
+    place:"chennai"
+}
+
+const{names,ages,cource,place}=Student;
+console.log(`Name:${names},`);
+console.log(`Age:${ages}`);
+console.log(`Course:${cource}`);
+console.log(`City:${place}`);
+
+// task 5
+
+const product = {
+    name: "Laptop",
+    price: 60000,
+    quantity: 2
+};
+ 
+const data=()=>{
+    const {name, price, quantity} = product;
+    const totalPrice = price * quantity;
+    console.log(`Product: ${name}`);
+    console.log(`Price: ${price}`);
+    console.log(`Quantity: ${quantity}`);
+    console.log(`Total Price: ${totalPrice}`);
+}
+data();
+
+// task 6
+
+
+const products1 = ["Laptop", "Mouse"];
+const products2 = ["Keyboard", "Monitor"];
+
+const allProducts = [...products1, ...products2];
+console.log(allProducts);
+
+// task7
+
+
+const user = {
+    name: "Bala",
+    age: 25,
+    role: "Developer"
+};
+console.log(user);
+
+const updatedUser = {...user,
+    age: 26,
+    role: "Senior Developer"
+};
+console.log(updatedUser);
+
+// task8
+
+const calculateTotal=(...prices)=>{
+    return prices.reduce((sum, price) => sum + price, 0);
+}
+console.log(calculateTotal(100, 200, 300, 400));
+
+
+// task 9
+
+const createUser=(name,age=87,city)=>{
+console.log(`Name: ${name}, Age: ${age}, City: ${city}`);
+}
+
+createUser("Alice",undefined,  "New York");
+    
+    // task 10
+
+    const users = {
+    name: "Bala",
+    age: 25
+};
+
+const getcity=(name,age,city)=>{
+    console.log(`Name: ${name}, Age: ${age}, City: ${city}`);
+}
+getcity(users.name, users.age);
+
+
+
+// task 11
+const userse = [
+    { name: "Bala", role: "Developer" },
+    { name: "Arun", role: "Designer" },
+    { name: "Kumar", role: "Tester" }
+];
+
+
+
+ for (const user of userse) {
+const{name,role}=userse;
+    console.log(`Name: ${user.name}, Role: ${user.role}`);
+ }
+    </script>
+</body>
+</html>

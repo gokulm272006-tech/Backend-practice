@@ -1,0 +1,85 @@
+<script>
+    // const val=9
+    // const promise= new Promise((resolve, reject) => {
+    //     if(val%2==0){
+    //         resolve(`the number is ${val} even`)
+    //     }else{
+    //         reject(`the number is ${val} odd`)
+    //     }
+    // })
+    // promise
+    // .then((data)=>{
+    //     console.log(data)
+    // }).catch((e)=>{
+    //     console.log(e)
+    // })
+
+
+    // task1
+     
+    //  const mark=new Promise((resolve, reject) => {
+    //     let mark=5;
+    //     mark>=35 ? resolve  ('pass'): reject ('fail');
+    //  })
+
+    //  mark.then((data)=>
+    //    console.log(data))
+    //    .catch((e)=>
+    //    console.log(e))
+
+    // task2
+
+    // const login=(login,password)=>{
+    //     return new Promise((resolve, reject) => {
+    //         setTimeout(()=>{
+    //         if(login==='admin' && password==='admin'){
+    //             resolve(login)
+    //         }else{
+    //             reject(invalid)
+    //         }
+    //     },2000);
+    //     })
+    // }
+    // login('admin','admin')
+    // .then((data)=>console.log(data))
+    // .catch((e)=>console.log(e))
+
+    // task 3
+
+    // const promise=new Promise((resolve, reject) => {
+    //     let product=5000;
+    //     let res=product*10/100
+    //     let result=res-product
+    //     if(result>0){
+    //         resolve(result)
+    //     }else{
+    //         reject("invalid")
+    //     }
+    // })
+    // promise.then((print)=>console.log(print))
+    // .catch((e)=>console.log(e))
+    // .finally(() => console.log("Got the output"));
+
+
+
+    // tassk 4
+
+
+   
+fetch("https://jsonplaceholder.typicode.com/users")
+    .then((response) => {
+        if (!response.ok) {
+            ("HTTP Error: " + response.status);
+        }
+        return response.json();
+    })
+    .then((users) => {
+        users.forEach((user) => {
+            console.log(user.name);
+        });
+    })
+    .catch((error) => {
+        console.log("Error:", error.message);
+    });
+
+</script>
